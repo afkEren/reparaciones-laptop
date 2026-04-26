@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Reparaciones Laptop</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>💻 Servicio Técnico</h1>
+    <p>Reparación de laptops</p>
+</header>
+
+<section class="form">
+    <h2>Solicitar servicio</h2>
+    <input type="text" id="name" placeholder="Tu nombre">
+    <input type="text" id="problem" placeholder="Describe el problema">
+    <button onclick="sendRequest()">Enviar</button>
+</section>
+
+<section class="panel">
+    <h2>📋 Panel de Clientes</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Problema</th>
+                <th>Estado</th>
+                <th>Acción</th>
+            </tr>
+        </thead>
+        <tbody id="clientTable"></tbody>
+    </table>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
